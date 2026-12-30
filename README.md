@@ -14,6 +14,10 @@ Nowadays, the COTS AI accelerators are turning to the direction of integrating m
 
 \[DAC'26\] Accelerating GPU Inference of Large Language Models with Moderately Unstructured Sparse Weight Matrices
 
+\[EuroSys'25\] Efficient Serving of Multiple Full-Model-Tuned LLMs
+
+\[PPoPP'25\] MARLIN: Mixed-Precision Auto-Regressive Parallel Inference on Large Language Models
+
 ## AMD/Intel
 
 
@@ -21,7 +25,7 @@ Nowadays, the COTS AI accelerators are turning to the direction of integrating m
 
 \[PPoPP'26\] ASM-SpMM: Unleashing the Potential of Arm SME for Sparse Matrix Multiplication Acceleration --- SME+SMV for any pattern sparsity. 
 
-\[PPoPP'?\] ?
+\[PPoPP'27\] ZAStencil: Cost-Guided Stencil Mapping on Arm SME2
 
 ------
 This repo will be actively maintained.
